@@ -62,3 +62,4 @@ Adopt one habit from day one: keep the Low focus on and never bring Mix past 30 
 Soundtoys Microshift is a trademark of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior, available controls and licensing may change between plugin versions, so check the current Soundtoys documentation and your account for the version you hold.
 
 <!-- m:922ec80a11 -->
+
